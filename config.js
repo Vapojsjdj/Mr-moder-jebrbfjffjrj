@@ -3,7 +3,7 @@ export const config = {
     API_KEY: "AIzaSyCH3t-PK-syEy-8x94GY8PLSPmBGCq7324",  // Your API key
     UPDATE_INTERVAL: 5000,  // Update messages every 5 seconds
     MAX_CHAT_MESSAGES: 100,  // Maximum messages displayed
-    DOWNLOAD_LINK: "https://www.profitableratecpm.com/kk2sreib?key=86a7faa4aa1d66823d4b1941fcadcb6f", // Download link to show after finding user
+    DOWNLOAD_LINK: "https://www.up-4ever.net/ma4sed6sxuv2", // Download link to show after finding user
     AD_DIRECT_LINK: "https://www.profitableratecpm.com/kk2sreib?key=86a7faa4aa1d66823d4b1941fcadcb6f", // Direct ad link for button clicks
     DEFAULT_VIDEO_ID: "KbH9d0PwEdA", // Default video ID
     HARDCODED_CHAT_ID: "", // Hardcoded chatId for default video - set to empty to always fetch via API
